@@ -2,7 +2,7 @@
 
 > A flower of gentle petals, associated with Eora or Necra. Usually adorned as a headress or laid at graves as a symbol of love or peace.
 
-### Effects
+**Effects**
 
 - Trait: Pacifism
 - Can not be removed by the wearer, but other players can remove it.
